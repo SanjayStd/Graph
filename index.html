@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Numerical Methods – Graph Tool</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjs@11/lib/browser/math.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Numerical Methods</h1>
+  <p class="subtitle">Graph & Numerical Evaluation</p>
+
+  <input id="equation" type="text"
+    placeholder="Equation: x^2-4 | sin(x) | 2x+3y=8">
+
+  <input id="xValue" type="number"
+    placeholder="Enter x value (optional)">
+
+  <button onclick="plotGraph()">Plot & Solve</button>
+
+  <div class="graph-box" id="graphBox">
+    <canvas id="graphCanvas"></canvas>
+  </div>
+
+  <div class="solution-box" id="solutionBox"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
